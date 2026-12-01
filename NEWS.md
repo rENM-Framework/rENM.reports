@@ -1,3 +1,5 @@
+# rENM.reports 0.2.0.9000
+
 # rENM.reports 0.2.0
 * The page-assembly functions no longer raise a warning each time they
   rasterize a caption or table. They passed `pdftools::pdf_convert()` a
