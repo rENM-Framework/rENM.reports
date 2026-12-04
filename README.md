@@ -1,6 +1,6 @@
 # rENM.reports
 
-![rENM](https://img.shields.io/badge/rENM-framework-blue) ![module](https://img.shields.io/badge/module-reports-informational)[![DOI](https://zenodo.org/badge/doi/10.5281/zenodo.20798788.svg)](https://doi.org/10.5281/zenodo.20798788)
+![rENM](https://img.shields.io/badge/rENM-framework-blue) ![module](https://img.shields.io/badge/module-reports-informational)[![DOI](https://zenodo.org/badge/doi/10.5281/zenodo.20798787.svg)](https://doi.org/10.5281/zenodo.20798787)
 
 **Reporting and synthesis outputs for the rENM Framework**
 
@@ -54,7 +54,7 @@ If Chrome is unavailable, PNG and PDF outputs are silently skipped with a consol
 
 ``` r
 # From GitHub
-remotes::install_github("rENM-Framework/rENM.reports")
+remotes::install_github("rENM-Framework/rENM.reports@v0.2.0")
 
 # From a local source directory
 remotes::install_local("rENM.reports")
